@@ -58,6 +58,7 @@ The arithmetic that decides where an image lands on a page - aspect fit, centrin
 
 ## Design
 
+
 Ink on paper.
 Warm paper `#FAFAF8` in light mode, `#101418` in dark, near-black ink for text, and a single deep ink-blue `#1E3A5F` for anything actionable.
 Green `#15803D` appears in exactly one place - the export-success state - so it never degrades into decoration.
